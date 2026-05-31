@@ -19,8 +19,8 @@ A simple Bash-based tool that analyzes email content for common phishing indicat
 ## Installation
 
 ```bash
-git clone https://github.com/yourusername/phishing-email-detector.git
-cd phishing-email-detector
+git clone https://github.com/Yogendra9982/phishing_email_detector.git
+cd phishing_email_detector
 chmod +x phishing-detector.sh
 ```
 
